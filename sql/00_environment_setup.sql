@@ -1,16 +1,23 @@
-/*
-Project Atlas
-Author: Reggie Hargrove
-Date: July 30, 2026
+-- ============================================
+-- Project Atlas
+-- Phase 1: Environment Setup
+-- ============================================
 
-Description:
-Initial environment verification.
-Confirms PostgreSQL and DBeaver are configured correctly.
-*/
+-- Confirm the active PostgreSQL database.
+SELECT current_database();
 
+-- Confirm the active PostgreSQL user.
+SELECT current_user;
+
+-- Confirm the PostgreSQL version.
+SELECT version();
+
+-- Confirm the active schema.
+SELECT current_schema();
+
+-- List tables currently available in the public schema.
 SELECT
-    'Project Atlas Environment Ready' AS status,
-    CURRENT_DATE AS today,
-    CURRENT_TIME AS current_time,
-    CURRENT_USER AS database_user,
-    version() AS postgres_version;
+    table_name
+FROM information_schema.tables
+WHERE table_schema = 'public'
+ORDER BY table_name;

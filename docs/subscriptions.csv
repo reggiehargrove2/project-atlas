@@ -1,0 +1,251 @@
+subscription_id,customer_id,plan_name,annual_contract_value,contract_term_months,seats_purchased,renewal_date,auto_renew,payment_status
+1,1,Growth,70600,36,402,2029-04-01,False,Current
+2,2,Starter,12000,24,83,2027-07-19,True,Current
+3,3,Growth,36700,36,379,2029-04-28,True,Past Due
+4,4,Enterprise,277200,36,2226,2028-11-09,True,Current
+5,5,Starter,27900,24,97,2027-05-05,False,Current
+6,6,Growth,71200,24,401,2028-04-18,True,Current
+7,7,Growth,64500,24,437,2027-12-25,True,Past Due
+8,8,Enterprise,120400,36,850,2028-03-07,True,Current
+9,9,Starter,21200,24,69,2028-04-08,True,Current
+10,10,Enterprise,139100,24,1906,2027-05-03,True,Current
+11,11,Growth,78100,24,320,2028-01-08,False,Current
+12,12,Growth,41400,24,339,2027-03-23,False,Current
+13,13,Growth,82300,12,252,2026-05-29,False,Past Due
+14,14,Growth,74100,36,318,2028-03-30,False,Current
+15,15,Growth,68200,12,355,2026-12-26,True,Current
+16,16,Enterprise,151200,36,1392,2028-12-21,True,Current
+17,17,Growth,79700,36,350,2029-01-24,False,Current
+18,18,Enterprise,290400,12,676,2027-01-30,True,Current
+19,19,Growth,44300,12,464,2026-09-09,True,Current
+20,20,Starter,21500,24,103,2027-01-01,True,Current
+21,21,Starter,23900,24,50,2027-11-04,False,Past Due
+22,22,Growth,67400,12,361,2026-10-27,True,Delinquent
+23,23,Growth,88600,24,151,2027-05-16,True,Current
+24,24,Growth,38000,36,483,2028-07-30,True,Current
+25,25,Starter,22300,36,95,2028-07-20,True,Current
+26,26,Starter,29200,36,106,2028-11-02,False,Current
+27,27,Enterprise,291900,36,512,2028-08-22,True,Current
+28,28,Starter,29100,12,100,2026-10-04,True,Past Due
+29,29,Growth,58100,36,182,2029-03-20,False,Current
+30,30,Growth,35700,24,170,2027-08-24,True,Current
+31,31,Starter,29500,36,67,2029-04-10,True,Current
+32,32,Enterprise,204100,36,1288,2028-01-03,True,Current
+33,33,Enterprise,114300,12,756,2026-06-09,True,Current
+34,34,Enterprise,214100,24,1367,2028-02-06,True,Current
+35,35,Starter,25300,24,87,2027-01-14,True,Current
+36,36,Starter,29800,12,104,2027-05-16,True,Current
+37,37,Starter,13100,24,87,2027-06-26,True,Current
+38,38,Growth,41700,12,200,2026-09-27,False,Current
+39,39,Enterprise,189700,36,839,2028-12-23,True,Current
+40,40,Growth,67500,36,192,2028-08-20,False,Current
+41,41,Growth,44800,12,343,2026-05-23,True,Current
+42,42,Enterprise,287300,36,586,2029-05-10,True,Current
+43,43,Starter,27500,12,33,2026-09-15,False,Current
+44,44,Growth,82200,24,258,2027-08-02,True,Current
+45,45,Growth,66400,12,302,2026-01-04,True,Current
+46,46,Starter,16300,36,31,2029-02-23,True,Current
+47,47,Growth,70000,36,469,2028-02-04,True,Delinquent
+48,48,Growth,43300,24,264,2028-03-22,True,Past Due
+49,49,Starter,22200,12,50,2026-04-19,False,Current
+50,50,Starter,17400,12,42,2027-03-03,False,Current
+51,51,Enterprise,199900,12,946,2026-04-26,True,Current
+52,52,Growth,47500,12,168,2026-11-24,True,Current
+53,53,Growth,34600,12,175,2026-01-02,True,Current
+54,54,Enterprise,246100,36,2006,2028-07-24,False,Current
+55,55,Enterprise,233600,24,742,2027-05-19,False,Current
+56,56,Growth,46500,12,111,2027-04-24,True,Current
+57,57,Growth,71300,12,145,2026-08-12,True,Current
+58,58,Starter,19800,24,89,2027-03-19,False,Current
+59,59,Growth,35100,36,379,2028-10-17,True,Current
+60,60,Growth,54500,12,194,2026-10-07,True,Current
+61,61,Starter,28400,36,54,2029-03-06,True,Delinquent
+62,62,Starter,25700,12,34,2026-11-29,True,Current
+63,63,Starter,20800,12,61,2026-04-25,True,Current
+64,64,Growth,73100,12,269,2026-05-29,True,Past Due
+65,65,Enterprise,156600,36,1537,2028-02-10,False,Past Due
+66,66,Starter,15900,12,39,2026-05-14,False,Current
+67,67,Growth,55500,24,445,2027-05-26,True,Current
+68,68,Starter,19100,12,98,2026-04-19,True,Current
+69,69,Growth,84800,24,235,2028-02-12,False,Current
+70,70,Growth,40600,24,245,2027-09-17,False,Current
+71,71,Growth,74400,12,324,2026-07-14,True,Current
+72,72,Growth,65100,36,349,2029-03-24,True,Current
+73,73,Starter,18700,12,65,2027-04-06,True,Current
+74,74,Growth,30900,24,452,2028-04-17,True,Delinquent
+75,75,Enterprise,117400,24,544,2028-04-21,True,Delinquent
+76,76,Enterprise,152300,36,1293,2028-07-30,True,Current
+77,77,Enterprise,189500,36,1858,2028-04-24,True,Current
+78,78,Growth,33300,12,229,2026-11-17,True,Current
+79,79,Growth,39300,12,100,2026-12-22,True,Current
+80,80,Growth,50200,36,291,2029-03-30,False,Current
+81,81,Starter,14000,12,106,2026-05-08,False,Current
+82,82,Growth,81800,12,214,2026-02-24,True,Current
+83,83,Starter,13100,12,43,2027-03-25,True,Current
+84,84,Starter,24000,36,68,2028-07-09,True,Current
+85,85,Starter,14400,12,109,2026-08-24,True,Current
+86,86,Growth,35000,36,399,2028-03-25,True,Current
+87,87,Growth,89600,12,210,2026-05-30,True,Current
+88,88,Growth,64400,36,492,2029-04-27,False,Current
+89,89,Starter,16800,12,55,2026-10-05,True,Current
+90,90,Growth,70900,24,411,2027-05-01,True,Past Due
+91,91,Enterprise,236400,12,756,2026-11-26,True,Current
+92,92,Starter,29200,36,52,2029-04-10,True,Current
+93,93,Growth,53700,12,108,2026-02-01,True,Current
+94,94,Growth,52100,24,133,2028-04-02,True,Past Due
+95,95,Growth,40300,24,181,2027-02-15,True,Current
+96,96,Starter,28300,36,103,2029-03-17,True,Current
+97,97,Enterprise,125400,36,923,2028-05-15,True,Current
+98,98,Enterprise,230400,24,453,2027-08-05,True,Current
+99,99,Starter,26700,24,48,2027-02-14,False,Current
+100,100,Starter,23000,12,108,2026-02-18,True,Current
+101,101,Enterprise,255000,36,417,2028-09-24,True,Current
+102,102,Starter,28200,12,89,2027-01-24,True,Current
+103,103,Growth,52200,36,453,2028-08-27,True,Current
+104,104,Enterprise,257500,24,2440,2027-05-13,True,Current
+105,105,Growth,33400,36,208,2028-04-03,False,Past Due
+106,106,Enterprise,145400,36,1101,2028-09-26,False,Current
+107,107,Growth,37900,24,324,2027-01-27,False,Current
+108,108,Starter,13900,36,30,2028-12-01,True,Current
+109,109,Starter,24600,36,95,2028-02-26,True,Current
+110,110,Starter,17900,24,110,2027-11-05,False,Current
+111,111,Growth,53400,24,403,2027-12-14,True,Current
+112,112,Starter,23000,24,35,2028-03-16,True,Past Due
+113,113,Starter,12500,36,101,2028-03-22,True,Current
+114,114,Growth,56900,12,177,2026-12-01,True,Current
+115,115,Growth,67200,12,323,2026-10-18,True,Current
+116,116,Growth,80500,36,450,2028-10-28,True,Past Due
+117,117,Starter,21600,12,88,2026-07-11,True,Current
+118,118,Starter,24600,36,82,2028-02-23,True,Current
+119,119,Growth,63800,12,285,2026-09-17,False,Current
+120,120,Growth,89500,12,144,2026-09-10,True,Past Due
+121,121,Growth,40700,24,147,2027-03-24,True,Past Due
+122,122,Enterprise,221400,24,1114,2027-06-10,True,Current
+123,123,Growth,35600,12,496,2026-01-01,True,Current
+124,124,Enterprise,107900,24,411,2027-12-04,False,Current
+125,125,Growth,84600,24,151,2028-02-20,False,Current
+126,126,Growth,42600,24,326,2027-10-30,True,Current
+127,127,Starter,17100,36,51,2028-12-25,True,Current
+128,128,Growth,82300,12,178,2026-08-28,False,Current
+129,129,Growth,82400,24,127,2027-11-13,True,Current
+130,130,Growth,54800,12,348,2026-11-20,False,Current
+131,131,Enterprise,176500,24,1646,2027-05-26,True,Current
+132,132,Growth,36800,36,390,2029-02-01,True,Current
+133,133,Growth,87900,24,308,2027-04-05,True,Past Due
+134,134,Starter,25400,24,47,2028-04-06,True,Current
+135,135,Starter,21000,24,44,2027-02-12,True,Current
+136,136,Enterprise,259700,12,675,2026-08-07,True,Current
+137,137,Enterprise,239100,24,1918,2027-03-26,True,Past Due
+138,138,Starter,26200,12,42,2026-02-12,True,Past Due
+139,139,Growth,84500,12,294,2026-05-11,True,Current
+140,140,Growth,60700,36,300,2029-02-05,True,Current
+141,141,Growth,38900,12,436,2026-02-20,True,Past Due
+142,142,Growth,76400,24,127,2028-04-29,True,Current
+143,143,Growth,32200,36,219,2028-12-22,True,Current
+144,144,Growth,57400,36,334,2028-07-28,True,Current
+145,145,Growth,61500,24,436,2028-05-05,False,Current
+146,146,Growth,41600,12,470,2026-02-16,True,Current
+147,147,Starter,22200,12,41,2027-01-09,False,Current
+148,148,Starter,25300,12,32,2027-02-23,True,Current
+149,149,Growth,68300,12,374,2026-06-06,True,Current
+150,150,Growth,47000,24,162,2028-01-01,True,Current
+151,151,Starter,20900,24,73,2027-02-11,True,Current
+152,152,Starter,19900,24,66,2028-03-26,True,Current
+153,153,Starter,18600,12,97,2027-01-05,True,Current
+154,154,Growth,61300,36,211,2028-03-05,True,Current
+155,155,Growth,31000,24,481,2028-02-06,False,Current
+156,156,Starter,21500,24,79,2028-05-07,True,Current
+157,157,Enterprise,208100,24,751,2027-02-23,True,Current
+158,158,Starter,23900,36,97,2028-06-04,True,Current
+159,159,Growth,34200,12,495,2026-03-12,False,Current
+160,160,Enterprise,271500,12,1230,2027-02-14,True,Current
+161,161,Growth,88300,24,492,2027-08-15,False,Past Due
+162,162,Growth,81600,36,428,2028-06-10,True,Current
+163,163,Starter,16200,24,120,2027-08-26,True,Current
+164,164,Growth,32000,36,417,2028-01-07,True,Current
+165,165,Growth,64600,36,207,2028-03-01,True,Current
+166,166,Growth,43900,12,461,2026-07-13,True,Current
+167,167,Growth,72300,12,164,2026-08-29,False,Past Due
+168,168,Starter,25200,12,63,2026-10-08,True,Current
+169,169,Enterprise,203800,36,1100,2028-09-26,False,Current
+170,170,Growth,41300,24,117,2028-01-17,True,Current
+171,171,Growth,54400,12,377,2027-01-08,True,Current
+172,172,Growth,75600,36,251,2028-05-03,True,Current
+173,173,Growth,67100,12,180,2026-09-15,False,Current
+174,174,Enterprise,91200,24,822,2027-03-04,True,Past Due
+175,175,Enterprise,143700,12,1976,2026-08-24,False,Current
+176,176,Enterprise,163400,12,429,2026-10-11,True,Past Due
+177,177,Enterprise,146100,12,1239,2026-09-11,True,Current
+178,178,Growth,85800,24,457,2027-06-27,True,Current
+179,179,Enterprise,228200,24,621,2027-12-25,True,Current
+180,180,Enterprise,129100,36,595,2028-09-07,True,Current
+181,181,Enterprise,110700,12,2002,2026-11-07,True,Current
+182,182,Starter,20800,36,65,2028-04-13,True,Current
+183,183,Growth,78700,24,431,2027-08-13,True,Current
+184,184,Starter,15300,36,26,2028-05-08,False,Current
+185,185,Growth,42500,24,482,2027-12-19,False,Current
+186,186,Starter,18500,24,65,2027-10-28,False,Current
+187,187,Enterprise,110300,12,1904,2027-02-08,False,Current
+188,188,Growth,42500,36,387,2028-08-24,False,Current
+189,189,Growth,89300,24,479,2028-03-31,True,Past Due
+190,190,Growth,78000,12,266,2027-03-03,False,Current
+191,191,Growth,49000,24,379,2028-04-24,True,Current
+192,192,Growth,32800,36,379,2028-11-17,True,Current
+193,193,Growth,68000,36,194,2028-03-25,True,Current
+194,194,Starter,14800,12,71,2026-10-24,True,Current
+195,195,Growth,85900,12,111,2026-06-23,True,Current
+196,196,Growth,69400,12,176,2026-06-15,False,Current
+197,197,Growth,40400,36,247,2028-05-08,True,Current
+198,198,Growth,79100,24,334,2027-10-10,True,Current
+199,199,Growth,35000,36,419,2028-12-13,False,Current
+200,200,Growth,63600,24,389,2027-10-26,True,Current
+201,201,Enterprise,116400,24,1563,2028-03-15,True,Current
+202,202,Starter,21600,36,73,2029-04-29,True,Current
+203,203,Enterprise,111600,24,2351,2027-02-27,False,Current
+204,204,Starter,19200,12,45,2026-01-15,False,Current
+205,205,Growth,36400,36,168,2029-02-25,False,Current
+206,206,Starter,12900,24,57,2027-05-10,False,Past Due
+207,207,Enterprise,173400,36,1170,2028-09-24,True,Current
+208,208,Starter,12400,12,69,2026-02-01,False,Past Due
+209,209,Growth,83400,36,182,2029-05-06,True,Current
+210,210,Enterprise,132000,24,1298,2027-05-06,False,Current
+211,211,Enterprise,101800,36,1401,2028-07-15,True,Current
+212,212,Growth,42400,12,462,2026-02-05,True,Current
+213,213,Growth,45700,12,227,2026-01-11,True,Current
+214,214,Growth,65600,36,164,2028-12-08,True,Current
+215,215,Growth,39400,36,113,2028-11-08,False,Current
+216,216,Starter,16000,24,88,2028-01-24,True,Current
+217,217,Growth,66200,12,126,2027-05-04,True,Current
+218,218,Growth,43500,24,341,2027-11-03,True,Current
+219,219,Enterprise,247400,36,856,2028-08-19,True,Current
+220,220,Starter,27500,36,42,2028-06-17,True,Current
+221,221,Growth,55000,24,430,2028-04-01,True,Current
+222,222,Enterprise,111300,36,1040,2028-01-21,True,Past Due
+223,223,Growth,51400,24,442,2028-01-11,False,Current
+224,224,Growth,83100,12,356,2026-05-27,True,Current
+225,225,Growth,84700,36,129,2029-05-07,True,Current
+226,226,Growth,63800,12,176,2026-09-16,False,Current
+227,227,Enterprise,246700,12,1873,2026-07-17,True,Past Due
+228,228,Starter,12500,36,109,2029-01-06,False,Past Due
+229,229,Growth,56700,36,461,2028-03-29,False,Current
+230,230,Starter,19100,36,100,2029-03-03,True,Current
+231,231,Growth,88200,12,364,2026-01-26,True,Current
+232,232,Growth,68200,24,362,2028-04-27,True,Past Due
+233,233,Enterprise,100600,12,623,2026-07-23,True,Current
+234,234,Starter,24700,24,83,2027-02-12,True,Delinquent
+235,235,Enterprise,197400,36,2470,2028-09-16,False,Current
+236,236,Starter,19100,24,87,2027-12-16,True,Current
+237,237,Starter,16500,24,103,2028-05-15,True,Current
+238,238,Starter,24300,12,27,2026-06-07,False,Current
+239,239,Growth,64800,24,387,2028-01-07,False,Current
+240,240,Enterprise,143600,12,1225,2026-08-13,True,Current
+241,241,Growth,61300,36,384,2028-04-18,True,Current
+242,242,Growth,62100,24,468,2027-09-03,True,Current
+243,243,Starter,23400,24,114,2027-08-08,True,Current
+244,244,Growth,68600,36,249,2029-03-14,False,Current
+245,245,Growth,65000,12,347,2026-11-17,True,Current
+246,246,Starter,16700,12,116,2026-08-21,True,Current
+247,247,Starter,16500,24,49,2027-01-01,True,Current
+248,248,Starter,28300,24,69,2027-03-07,True,Current
+249,249,Growth,47300,36,335,2028-11-11,False,Current
+250,250,Starter,14700,36,117,2028-07-03,False,Current

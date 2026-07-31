@@ -1,0 +1,36 @@
+{
+  "dataset_name": "Project Atlas Synthetic Customer Analytics Dataset",
+  "purpose": "Portfolio and SQL practice dataset for customer health, churn risk, product adoption, and support analysis.",
+  "disclaimer": "All companies and records are fictional and synthetically generated.",
+  "tables": {
+    "customers.csv": {
+      "primary_key": "customer_id",
+      "rows": 250,
+      "description": "Customer account master data."
+    },
+    "subscriptions.csv": {
+      "primary_key": "subscription_id",
+      "foreign_keys": {
+        "customer_id": "customers.customer_id"
+      },
+      "rows": 250,
+      "description": "Commercial and contract information."
+    },
+    "monthly_usage.csv": {
+      "primary_key": "usage_id",
+      "foreign_keys": {
+        "customer_id": "customers.customer_id"
+      },
+      "rows": 3000,
+      "description": "Monthly product usage and adoption metrics."
+    },
+    "support_tickets.csv": {
+      "primary_key": "ticket_id",
+      "foreign_keys": {
+        "customer_id": "customers.customer_id"
+      },
+      "rows": 2130,
+      "description": "Support cases, severity, resolution, and satisfaction."
+    }
+  }
+}

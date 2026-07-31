@@ -116,13 +116,13 @@ A growing software company needs a repeatable way to answer:
 
 \### Phase 3 – Data Integration
 
-\- \[ ] Import customers
+\- \[x] Import customers
 
-\- \[ ] Import subscriptions
+\- \[x] Import subscriptions
 
-\- \[ ] Import monthly usage
+\- \[x] Import monthly usage
 
-\- \[ ] Import support tickets
+\- \[x] Import support tickets
 
 
 
@@ -198,30 +198,6 @@ project-atlas/
 
 
 
-\## Skills Demonstrated
-
-
-
-\- SQL data modeling
-
-\- PostgreSQL administration
-
-\- Python automation
-
-\- Business analytics
-
-\- Customer success analytics
-
-\- Dashboard development
-
-\- AI prompt engineering
-
-\- Git version control
-
-\- Technical documentation
-
-
-
 \## Milestone 2 – Relational Database Design ✅
 
 
@@ -244,21 +220,121 @@ Designed and implemented a normalized PostgreSQL database for Project Atlas.
 
 
 
-\### Concepts Learned
 
 
+\### Technical Concepts Demonstrated
+
+
+
+\#### Database Fundamentals
 
 \- Relational database design
 
-\- Primary Keys
+\- Data normalization
 
-\- Foreign Keys
+\- Entity relationships
 
-\- Database normalization
+\- Primary keys
+
+\- Foreign keys
+
+\- Referential integrity
+
+
+
+\#### SQL Fundamentals
 
 \- SQL data types
 
-\- Table relationships
+\- CREATE TABLE statements
 
-\- SQL debugging in PostgreSQL/DBeaver
+\- Data import and validation
+
+\- Basic SQL querying
+
+\- Database health checks
+
+
+
+\#### Data Engineering Concepts
+
+\- Schema design
+
+\- CSV data integration
+
+\- Data quality verification
+
+\- Post-import validation
+
+\- One-to-many relationships
+
+
+
+\#### Development Workflow
+
+\- PostgreSQL with DBeaver
+
+\- Git version control
+
+\- AI-assisted SQL development
+
+\- Technical debugging
+
+\## Skills Demonstrated
+
+
+
+\### Database Engineering
+
+\- Relational database design
+
+\- Data normalization
+
+\- PostgreSQL
+
+\- SQL schema design
+
+\- Primary and foreign key implementation
+
+\- Data integration and validation
+
+
+
+\### SQL \& Analytics
+
+\- SQL querying
+
+\- Data quality validation
+
+\- Customer analytics
+
+\- Customer health analysis
+
+\- Churn analysis
+
+\- Business intelligence fundamentals
+
+
+
+\### AI-Assisted Development
+
+\- Requirements-driven prompt engineering
+
+\- AI-assisted SQL development
+
+\- AI-assisted debugging
+
+\- Technical documentation
+
+
+
+\### Professional Tools
+
+\- Git \& GitHub
+
+\- DBeaver
+
+\- PostgreSQL
+
+
 

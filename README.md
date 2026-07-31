@@ -2,11 +2,15 @@
 
 
 
-> 🚧 \*\*Status:\*\* In Progress (Week 1 of 8)
+> > \*\*Current Status:\*\* Phase 2 Complete ✅ 
+
+&#x20;
+
+> Designed and implemented a normalized PostgreSQL relational database consisting of four related tables (`customers`, `subscriptions`, `monthly\_usage`, and `support\_tickets`). The next milestone is importing synthetic customer data and performing business analysis.
 
 >
 
-> Building an end-to-end customer analytics platform using SQL, Python, Power BI, and AI to demonstrate technical program management and strategic operations capabilities.
+
 
 
 
@@ -18,7 +22,7 @@ Project Atlas is an end-to-end customer analytics platform built to simulate the
 
 
 
-The project combines data engineering, SQL analytics, Python automation, business intelligence, and AI-generated insights to transform raw customer data into executive-ready recommendations.
+The project combines data engineering, SQL analytics, Python automation, business intelligence, and AI-generated insights to transform raw customer data into executive-ready recommendations. 
 
 
 
@@ -74,9 +78,13 @@ A growing software company needs a repeatable way to answer:
 
 
 
+
+
 \## Project Roadmap
 
 
+
+\### Phase 1 – Environment Setup
 
 \- \[x] Install PostgreSQL and DBeaver
 
@@ -86,19 +94,61 @@ A growing software company needs a repeatable way to answer:
 
 \- \[x] Create and publish the GitHub repository
 
-\- \[ ] Design the customer database
 
-\- \[ ] Load fictional customer data
 
-\- \[ ] Perform customer-health analysis
+\### Phase 2 – Database Design
 
-\- \[ ] Build churn-risk logic
+\- \[x] Define business requirements
+
+\- \[x] Design relational database schema
+
+\- \[x] Create customers table
+
+\- \[x] Create subscriptions table
+
+\- \[x] Create monthly\_usage table
+
+\- \[x] Create support\_tickets table
+
+\- \[x] Define primary and foreign key relationships
+
+
+
+\### Phase 3 – Data Integration
+
+\- \[ ] Import customers
+
+\- \[ ] Import subscriptions
+
+\- \[ ] Import monthly usage
+
+\- \[ ] Import support tickets
+
+
+
+\### Phase 4 – Business Analytics
+
+\- \[ ] Analyze customer health
+
+\- \[ ] Identify churn risk
+
+\- \[ ] Analyze product adoption
+
+\- \[ ] Analyze support burden
+
+\- \[ ] Build executive SQL reports
+
+
+
+\### Phase 5 – Automation \& AI
 
 \- \[ ] Create Python automation
 
-\- \[ ] Build a Power BI dashboard
+\- \[ ] Build Power BI dashboard
 
-\- \[ ] Generate AI-assisted executive recommendations
+\- \[ ] Integrate LLM analysis
+
+\- \[ ] Generate executive recommendations
 
 
 
@@ -169,4 +219,46 @@ project-atlas/
 \- Git version control
 
 \- Technical documentation
+
+
+
+\## Milestone 2 – Relational Database Design ✅
+
+
+
+Designed and implemented a normalized PostgreSQL database for Project Atlas.
+
+
+
+\### Tables Created
+
+
+
+\- customers
+
+\- subscriptions
+
+\- monthly\_usage
+
+\- support\_tickets
+
+
+
+\### Concepts Learned
+
+
+
+\- Relational database design
+
+\- Primary Keys
+
+\- Foreign Keys
+
+\- Database normalization
+
+\- SQL data types
+
+\- Table relationships
+
+\- SQL debugging in PostgreSQL/DBeaver
 
